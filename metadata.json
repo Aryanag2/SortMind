@@ -1,0 +1,5 @@
+{
+  "name": "SortMind OS",
+  "description": "A simulated desktop OS with an AI-powered file organizer using Gemini 2.0 Flash.",
+  "requestFramePermissions": []
+}
